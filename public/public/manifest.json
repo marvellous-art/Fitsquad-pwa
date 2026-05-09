@@ -1,0 +1,18 @@
+{
+  "name": "FitSquad",
+  "short_name": "FitSquad",
+  "description": "Smart social workout app that adapts to your body",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#07070F",
+  "theme_color": "#4ECDC4",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
